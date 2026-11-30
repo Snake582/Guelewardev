@@ -8,18 +8,23 @@ import projet6 from "../../asset/projet6.jpg";
 import projet7 from "../../asset/projet7.png";
 import projet8 from "../../asset/projet8.png";
 import projet9 from "../../asset/projet9.png";
+import projet10 from "../../asset/projet10.png";
+import projet11 from "../../asset/projet11.png";
 import Reveal from "../Reveal/Reveal";
 
 const projects = [
-  { title: "Landing Page Moderne", description: { FR: "Site vitrine responsive développé en HTML/CSS.", EN: "Responsive showcase site built with HTML/CSS." }, image: projet1, link: "https://snake582.github.io/projet1/" },
-  { title: "Portfolio Personnel", description: { FR: "Portfolio professionnel développé avec React.", EN: "Professional portfolio built with React." }, image: projet2, link: "https://snake582.github.io/" },
-  { title: "Maison Déco", description: { FR: "Site e-commerce design et responsive.", EN: "Responsive, design-forward e-commerce site." }, image: projet3, link: "https://snake582.github.io/Maisondeco/" },
-  { title: "Ndougou E-commerce", description: { FR: "Plateforme e-commerce complète.", EN: "Full e-commerce platform." }, image: projet4, link: "https://snake582.github.io/Ndougou-ecommerce/" },
+  {title: "Teranga-Gourmet", description: { FR: "Site web de restaurant moderne et responsive.", EN: "Modern and responsive restaurant website." }, image: projet11, link: "https://teranga-gourmet.vercel.app/" },
+  { title: "DigiFact-sn", description: { FR: "site web de facturation gratuite.", EN: "Free invoicing website." }, image: projet10, link: "https://digi-factsn.vercel.app/" },
   { title: "Touki Travel", description: { FR: "Application moderne de réservation de voyages.", EN: "Modern travel booking application." }, image: projet5, link: "https://touki-travel.vercel.app/" },
   { title: "Ice Cream Shop", description: { FR: "Application moderne développée avec Next.js.", EN: "Modern app built with Next.js." }, image: projet6, link: "https://ice-cream-vert-phi.vercel.app/" },
   { title: "Cabinet IDAC SARL", description: { FR: "Site institutionnel professionnel.", EN: "Professional corporate website." }, image: projet7, link: "https://cabinet-idac-sarl.vercel.app/" },
   { title: "WATI SARL", description: { FR: "Site vitrine d'entreprise orienté business.", EN: "Business-oriented company showcase site." }, image: projet8, link: "https://www.watisarl.com/" },
   { title: "Coffee Shop", description: { FR: "Application de gestion de commandes pour un coffee shop.", EN: "Order management app for a coffee shop." }, image: projet9, link: "https://cofeeshop-gold.vercel.app/" },
+  { title: "Landing Page Moderne", description: { FR: "Site vitrine responsive développé en HTML/CSS.", EN: "Responsive showcase site built with HTML/CSS." }, image: projet1, link: "https://snake582.github.io/projet1/" },
+  { title: "Portfolio Personnel", description: { FR: "Portfolio professionnel développé avec React.", EN: "Professional portfolio built with React." }, image: projet2, link: "https://snake582.github.io/" },
+  { title: "Maison Déco", description: { FR: "Site e-commerce design et responsive.", EN: "Responsive, design-forward e-commerce site." }, image: projet3, link: "https://snake582.github.io/Maisondeco/" },
+  { title: "Ndougou E-commerce", description: { FR: "Plateforme e-commerce complète.", EN: "Full e-commerce platform." }, image: projet4, link: "https://snake582.github.io/Ndougou-ecommerce/" },
+  
 ];
 
 const titleText = {

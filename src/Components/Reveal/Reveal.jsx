@@ -1,7 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
 
-// Simple wrapper that adds a fade/slide-up animation once the element
-// scrolls into view. Keeps section files clean.
 const Reveal = ({ children, className = "", delay = 0 }) => {
   const ref = useRef(null);
   const [visible, setVisible] = useState(false);
