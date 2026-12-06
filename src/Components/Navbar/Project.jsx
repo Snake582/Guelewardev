@@ -1,8 +1,6 @@
 import React from "react";
 import projet1 from "../../asset/projet1.jpg";
 import projet2 from "../../asset/projet2.jpg";
-import projet3 from "../../asset/projet3.jpg";
-import projet4 from "../../asset/projet4.jpg";
 import projet5 from "../../asset/projet5.jpg";
 import projet6 from "../../asset/projet6.jpg";
 import projet7 from "../../asset/projet7.png";
@@ -21,10 +19,7 @@ const projects = [
   { title: "WATI SARL", description: { FR: "Site vitrine d'entreprise orienté business.", EN: "Business-oriented company showcase site." }, image: projet8, link: "https://www.watisarl.com/" },
   { title: "Coffee Shop", description: { FR: "Application de gestion de commandes pour un coffee shop.", EN: "Order management app for a coffee shop." }, image: projet9, link: "https://cofeeshop-gold.vercel.app/" },
   { title: "Landing Page Moderne", description: { FR: "Site vitrine responsive développé en HTML/CSS.", EN: "Responsive showcase site built with HTML/CSS." }, image: projet1, link: "https://snake582.github.io/projet1/" },
-  { title: "Portfolio Personnel", description: { FR: "Portfolio professionnel développé avec React.", EN: "Professional portfolio built with React." }, image: projet2, link: "https://snake582.github.io/" },
-  { title: "Maison Déco", description: { FR: "Site e-commerce design et responsive.", EN: "Responsive, design-forward e-commerce site." }, image: projet3, link: "https://snake582.github.io/Maisondeco/" },
-  { title: "Ndougou E-commerce", description: { FR: "Plateforme e-commerce complète.", EN: "Full e-commerce platform." }, image: projet4, link: "https://snake582.github.io/Ndougou-ecommerce/" },
-  
+  { title: "Gestionnaire de Budget", description: { FR: "Gestionnaire de Budget développé avec HTML/CSS/JAVASCRIPT.", EN: "Gestionnaire de Budget built with HTML/CSS/JAVASCRIPT." }, image: projet2, link: "https://snake582.github.io/" },
 ];
 
 const titleText = {

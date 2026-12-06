@@ -2,7 +2,7 @@ import React from "react";
 import maphoto from "../../asset/maphoto.png";
 import { FaGithub, FaInstagram, FaLinkedin, FaTwitter } from "react-icons/fa";
 import { FaSquareWhatsapp } from "react-icons/fa6";
-import cvFile from "../../asset/CV_Mamadou_Kaba_Diagne.pdf";
+import cvFile from "../../asset/CV_Mamadou_Kaba_Diagne_.pdf";
 import Reveal from "../Reveal/Reveal";
 
 const content = {
@@ -88,7 +88,7 @@ const Home = ({ language }) => {
             </a>
             <a
               href={cvFile}
-              download="CV_Mamadou_Kaba_Diagne.pdf"
+              download="CV_Mamadou_Kaba_Diagne_.pdf"
               className="px-7 py-3 border border-ink-500 text-gray-200 font-semibold rounded-xl hover:border-accent hover:text-accent transition duration-300 text-center"
             >
               {t.download}
